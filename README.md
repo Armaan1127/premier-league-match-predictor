@@ -1,14 +1,12 @@
 # Premier League Match Predictor
 
-**Live Demo:** https://premier-league-match-predictor-lbsy.onrender.com
-
 A machine learning web application that predicts the probabilities of Premier League matches ending in a home win, draw, or away win.
 
 Built with **Python, Flask, and scikit-learn**, the application combines historical match data, current-season team statistics, and live Premier League fixtures to generate predictions through an interactive web interface.
 
 ![Liverpool vs Arsenal outcome probabilities](docs/prediction.jpg)
 
-*Example fixture and illustrative probabilities. The live demo may take a moment to start.*
+*Example fixture and illustrative probabilities.*
 
 ## Features
 
@@ -188,5 +186,3 @@ premier-league-match-predictor/
 The application is deployed on **Render** using **Gunicorn**.
 
 The `FOOTBALL_API_KEY` environment variable is configured securely in Render rather than stored in the repository.
-
-**Live Application:** https://premier-league-match-predictor-lbsy.onrender.com
