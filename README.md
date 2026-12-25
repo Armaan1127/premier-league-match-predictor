@@ -6,6 +6,10 @@ A machine learning web application that predicts the probabilities of Premier Le
 
 Built with **Python, Flask, and scikit-learn**, the application combines historical match data, current-season team statistics, and live Premier League fixtures to generate predictions through an interactive web interface.
 
+![Liverpool vs Arsenal outcome probabilities](docs/prediction.jpg)
+
+*Example fixture and illustrative probabilities. The live demo may take a moment to start.*
+
 ## Features
 
 ### Web Application
@@ -55,6 +59,8 @@ Historical data was split chronologically, using the first 80% of matches for tr
 |---|---|
 | Log Loss | 1.0186 |
 | Accuracy | 50.83% |
+
+The model reduced log loss by **6.2%** relative to the baseline in the original evaluation. The current training script fits the final model and does not rerun that comparison.
 
 After evaluation, the final model is trained on all available historical matches before generating current-season predictions.
 
